@@ -23,10 +23,10 @@ https://miro.com/app/board/uXjVKztqeIc=/?share_link_id=808693294741
 
 
 # Banco de dados
-[Documentação do Banco de Dados](https://github.com/diname/tech-challenge-fiap/wiki/Decisão-de-Arquitetura-do-Banco-de-dados)
+[Documentação do Banco de Dados](https://github.com/Grupo-26-FIAP/tech-challenge-fiap/wiki/Decisão-de-Arquitetura-do-Banco-de-dados)
 
 # Fluxo de teste
-[Fluxo de teste](https://github.com/diname/tech-challenge-fiap/wiki/Fluxo-de-teste)
+[Fluxo de teste](https://github.com/Grupo-26-FIAP/tech-challenge-fiap/wiki/Fluxo-de-teste)
 
 
 
